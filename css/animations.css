@@ -1,0 +1,4 @@
+@keyframes pop{50%{transform:scale(1.5)}}@keyframes line{from{width:0}to{width:100%}}@keyframes blur{from{filter:blur(18px);opacity:0;transform:scale(1.2)}}@keyframes rise{from{opacity:0;transform:translateY(60px);filter:blur(8px)}}
+.hero h1{animation:rise 1.2s .6s both}.rv{opacity:0;transform:translateY(40px);filter:blur(6px);transition:.9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none;filter:none}
+.bump{animation:pop .4s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none;filter:none}}
